@@ -1,0 +1,344 @@
+{
+ "engine": "local sweep, real Yahoo candles, ATR 1.5xSL/3xTP, 1.5% risk, spread-inclusive, SL-first conservative fills",
+ "total_runs": 33746,
+ "total_trades": 418973,
+ "by_strategy": {
+  "ma_crossover": {
+   "runs": 4308,
+   "trades": 49039,
+   "netR": -9300.7,
+   "r_per_trade": -0.1897,
+   "pct_cells_positive": 37.7
+  },
+  "rsi": {
+   "runs": 3231,
+   "trades": 28382,
+   "netR": -4409.0,
+   "r_per_trade": -0.1553,
+   "pct_cells_positive": 37.7
+  },
+  "bollinger": {
+   "runs": 3231,
+   "trades": 61159,
+   "netR": -9727.6,
+   "r_per_trade": -0.1591,
+   "pct_cells_positive": 33.7
+  },
+  "macd": {
+   "runs": 4308,
+   "trades": 89839,
+   "netR": -17541.7,
+   "r_per_trade": -0.1953,
+   "pct_cells_positive": 33.2
+  },
+  "ema_cross": {
+   "runs": 3231,
+   "trades": 19130,
+   "netR": -3477.9,
+   "r_per_trade": -0.1818,
+   "pct_cells_positive": 39.6
+  },
+  "supertrend": {
+   "runs": 3231,
+   "trades": 40908,
+   "netR": -8986.8,
+   "r_per_trade": -0.2197,
+   "pct_cells_positive": 34.5
+  },
+  "donchian": {
+   "runs": 1436,
+   "trades": 26140,
+   "netR": -5456.5,
+   "r_per_trade": -0.2087,
+   "pct_cells_positive": 32.5
+  },
+  "rsi_pullback": {
+   "runs": 2154,
+   "trades": 25165,
+   "netR": -5995.2,
+   "r_per_trade": -0.2382,
+   "pct_cells_positive": 31.7
+  },
+  "keltner_breakout": {
+   "runs": 2154,
+   "trades": 27409,
+   "netR": -6677.2,
+   "r_per_trade": -0.2436,
+   "pct_cells_positive": 33.8
+  },
+  "triple_ema": {
+   "runs": 2154,
+   "trades": 12295,
+   "netR": -2343.3,
+   "r_per_trade": -0.1906,
+   "pct_cells_positive": 39.6
+  },
+  "ict_fvg": {
+   "runs": 4308,
+   "trades": 39507,
+   "netR": -7984.1,
+   "r_per_trade": -0.2021,
+   "pct_cells_positive": 34.8
+  }
+ },
+ "by_symbol": {
+  "EURUSD": {
+   "trades": 93281,
+   "r_per_trade": -0.189
+  },
+  "GBPUSD": {
+   "trades": 94324,
+   "r_per_trade": -0.1736
+  },
+  "USDJPY": {
+   "trades": 67090,
+   "r_per_trade": -0.1314
+  },
+  "AUDUSD": {
+   "trades": 100261,
+   "r_per_trade": -0.3376
+  },
+  "DXY": {
+   "trades": 30443,
+   "r_per_trade": -0.1637
+  },
+  "GOLD": {
+   "trades": 24621,
+   "r_per_trade": -0.0251
+  },
+  "SPX": {
+   "trades": 8953,
+   "r_per_trade": 0.0419
+  }
+ },
+ "by_timeframe": {
+  "1h": {
+   "trades": 181256,
+   "r_per_trade": -0.0833
+  },
+  "1d": {
+   "trades": 6296,
+   "r_per_trade": -0.0013
+  },
+  "15m": {
+   "trades": 53584,
+   "r_per_trade": -0.1655
+  },
+  "5m": {
+   "trades": 177837,
+   "r_per_trade": -0.3258
+  }
+ },
+ "ict_detail": {
+  "AUDUSD/15m": {
+   "trades": 1638,
+   "r_per_trade": -0.3378
+  },
+  "AUDUSD/1d": {
+   "trades": 0,
+   "r_per_trade": 0
+  },
+  "AUDUSD/1h": {
+   "trades": 3098,
+   "r_per_trade": -0.1133
+  },
+  "AUDUSD/5m": {
+   "trades": 5332,
+   "r_per_trade": -0.4653
+  },
+  "DXY/1d": {
+   "trades": 59,
+   "r_per_trade": 0.8607
+  },
+  "DXY/1h": {
+   "trades": 2715,
+   "r_per_trade": -0.0985
+  },
+  "EURUSD/15m": {
+   "trades": 1541,
+   "r_per_trade": -0.2533
+  },
+  "EURUSD/1d": {
+   "trades": 0,
+   "r_per_trade": 0
+  },
+  "EURUSD/1h": {
+   "trades": 2901,
+   "r_per_trade": -0.0684
+  },
+  "EURUSD/5m": {
+   "trades": 5139,
+   "r_per_trade": -0.3664
+  },
+  "GBPUSD/15m": {
+   "trades": 1466,
+   "r_per_trade": -0.1411
+  },
+  "GBPUSD/1d": {
+   "trades": 0,
+   "r_per_trade": 0
+  },
+  "GBPUSD/1h": {
+   "trades": 3128,
+   "r_per_trade": -0.0747
+  },
+  "GBPUSD/5m": {
+   "trades": 4953,
+   "r_per_trade": -0.227
+  },
+  "GOLD/1d": {
+   "trades": 102,
+   "r_per_trade": 0.3479
+  },
+  "GOLD/1h": {
+   "trades": 1827,
+   "r_per_trade": 0.0405
+  },
+  "SPX/1d": {
+   "trades": 50,
+   "r_per_trade": 0.5559
+  },
+  "SPX/1h": {
+   "trades": 571,
+   "r_per_trade": -0.0377
+  },
+  "USDJPY/15m": {
+   "trades": 733,
+   "r_per_trade": -0.157
+  },
+  "USDJPY/1d": {
+   "trades": 0,
+   "r_per_trade": 0
+  },
+  "USDJPY/1h": {
+   "trades": 2346,
+   "r_per_trade": -0.0406
+  },
+  "USDJPY/5m": {
+   "trades": 1908,
+   "r_per_trade": -0.1318
+  }
+ },
+ "top_cells": [
+  {
+   "strategy": "ma_crossover",
+   "params": "{\"fast\":20,\"slow\":50}",
+   "symbol": "SPX",
+   "tf": "1h",
+   "trades": 54,
+   "r_per_trade": 0.5412,
+   "netR": 29.23,
+   "positive_windows": "7/8"
+  },
+  {
+   "strategy": "rsi",
+   "params": "{\"p\":21,\"os\":30,\"ob\":70}",
+   "symbol": "GBPUSD",
+   "tf": "15m",
+   "trades": 45,
+   "r_per_trade": 0.5053,
+   "netR": 22.74,
+   "positive_windows": "8/12"
+  },
+  {
+   "strategy": "donchian",
+   "params": "{\"p\":10}",
+   "symbol": "GOLD",
+   "tf": "1d",
+   "trades": 38,
+   "r_per_trade": 0.415,
+   "netR": 15.77,
+   "positive_windows": "3/4"
+  },
+  {
+   "strategy": "ema_cross",
+   "params": "{\"fast\":30,\"slow\":200}",
+   "symbol": "USDJPY",
+   "tf": "15m",
+   "trades": 30,
+   "r_per_trade": 0.4037,
+   "netR": 12.11,
+   "positive_windows": "8/12"
+  },
+  {
+   "strategy": "rsi",
+   "params": "{\"p\":21,\"os\":30,\"ob\":70}",
+   "symbol": "EURUSD",
+   "tf": "15m",
+   "trades": 54,
+   "r_per_trade": 0.3344,
+   "netR": 18.06,
+   "positive_windows": "8/12"
+  },
+  {
+   "strategy": "ma_crossover",
+   "params": "{\"fast\":20,\"slow\":100}",
+   "symbol": "USDJPY",
+   "tf": "1h",
+   "trades": 134,
+   "r_per_trade": 0.3136,
+   "netR": 42.03,
+   "positive_windows": "23/31"
+  },
+  {
+   "strategy": "supertrend",
+   "params": "{\"p\":14,\"mult\":3}",
+   "symbol": "SPX",
+   "tf": "1h",
+   "trades": 85,
+   "r_per_trade": 0.2914,
+   "netR": 24.77,
+   "positive_windows": "5/8"
+  },
+  {
+   "strategy": "rsi",
+   "params": "{\"p\":14,\"os\":25,\"ob\":75}",
+   "symbol": "GBPUSD",
+   "tf": "15m",
+   "trades": 54,
+   "r_per_trade": 0.2857,
+   "netR": 15.43,
+   "positive_windows": "7/12"
+  },
+  {
+   "strategy": "rsi",
+   "params": "{\"p\":14,\"os\":25,\"ob\":75}",
+   "symbol": "EURUSD",
+   "tf": "15m",
+   "trades": 61,
+   "r_per_trade": 0.2672,
+   "netR": 16.3,
+   "positive_windows": "5/12"
+  },
+  {
+   "strategy": "ema_cross",
+   "params": "{\"fast\":30,\"slow\":50}",
+   "symbol": "SPX",
+   "tf": "1h",
+   "trades": 47,
+   "r_per_trade": 0.2629,
+   "netR": 12.36,
+   "positive_windows": "5/8"
+  },
+  {
+   "strategy": "supertrend",
+   "params": "{\"p\":10,\"mult\":4}",
+   "symbol": "SPX",
+   "tf": "1h",
+   "trades": 66,
+   "r_per_trade": 0.2583,
+   "netR": 17.05,
+   "positive_windows": "6/8"
+  },
+  {
+   "strategy": "ema_cross",
+   "params": "{\"fast\":30,\"slow\":200}",
+   "symbol": "GBPUSD",
+   "tf": "15m",
+   "trades": 35,
+   "r_per_trade": 0.2485,
+   "netR": 8.7,
+   "positive_windows": "7/12"
+  }
+ ]
+}

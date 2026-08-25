@@ -1,0 +1,128 @@
+[
+ {
+  "sym": "EUR/USD",
+  "fast": 9,
+  "slow": 21,
+  "positions": 536,
+  "pnl": -744.85
+ },
+ {
+  "sym": "EUR/USD",
+  "fast": 10,
+  "slow": 20,
+  "positions": 524,
+  "pnl": -670.99
+ },
+ {
+  "sym": "EUR/USD",
+  "fast": 20,
+  "slow": 50,
+  "positions": 219,
+  "pnl": -149.83
+ },
+ {
+  "sym": "EUR/USD",
+  "fast": 10,
+  "slow": 50,
+  "positions": 303,
+  "pnl": -148.97
+ },
+ {
+  "sym": "EUR/USD",
+  "fast": 20,
+  "slow": 100,
+  "positions": 169,
+  "pnl": 1.03
+ },
+ {
+  "sym": "EUR/USD",
+  "fast": 50,
+  "slow": 200,
+  "positions": 87,
+  "pnl": -364.77
+ },
+ {
+  "sym": "GBP/USD",
+  "fast": 9,
+  "slow": 21,
+  "positions": 554,
+  "pnl": -439.67
+ },
+ {
+  "sym": "GBP/USD",
+  "fast": 10,
+  "slow": 20,
+  "positions": 544,
+  "pnl": -214.45
+ },
+ {
+  "sym": "GBP/USD",
+  "fast": 20,
+  "slow": 50,
+  "positions": 251,
+  "pnl": -708.29
+ },
+ {
+  "sym": "GBP/USD",
+  "fast": 10,
+  "slow": 50,
+  "positions": 347,
+  "pnl": -1063.61
+ },
+ {
+  "sym": "GBP/USD",
+  "fast": 20,
+  "slow": 100,
+  "positions": 159,
+  "pnl": 190.09
+ },
+ {
+  "sym": "GBP/USD",
+  "fast": 50,
+  "slow": 200,
+  "positions": 89,
+  "pnl": -1553.17
+ },
+ {
+  "sym": "AUD/USD",
+  "fast": 9,
+  "slow": 21,
+  "positions": 557,
+  "pnl": -1116.49
+ },
+ {
+  "sym": "AUD/USD",
+  "fast": 10,
+  "slow": 20,
+  "positions": 551,
+  "pnl": -1184.21
+ },
+ {
+  "sym": "AUD/USD",
+  "fast": 20,
+  "slow": 50,
+  "positions": 247,
+  "pnl": -806.2
+ },
+ {
+  "sym": "AUD/USD",
+  "fast": 10,
+  "slow": 50,
+  "positions": 333,
+  "pnl": -615.68
+ },
+ {
+  "sym": "AUD/USD",
+  "fast": 20,
+  "slow": 100,
+  "positions": 164,
+  "pnl": -245.87
+ },
+ {
+  "sym": "AUD/USD",
+  "fast": 50,
+  "slow": 200,
+  "positions": 87,
+  "pnl": -1028.6
+ }
+]

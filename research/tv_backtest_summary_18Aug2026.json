@@ -1,0 +1,16 @@
+{
+  "run_at": "2026-08-18T03:10Z",
+  "engine": "TradingView MCP (Yahoo Finance data), commission 0.1%, slippage 0.05%",
+  "runs": "14 compare_strategies calls = 126 strategy backtests + 8 walk-forwards",
+  "daily_2y_winners": {
+    "EURUSD": {"winner": "donchian", "ret_pct": 7.19, "walk_forward": "OVERFITTED - zero OOS trades"},
+    "GBPUSD": {"winner": "bollinger", "ret_pct": 2.52, "walk_forward": "OVERFITTED - robustness -0.09"},
+    "USDJPY": {"winner": "donchian", "ret_pct": 12.41, "walk_forward": "OVERFITTED - 1 OOS trade, robustness 0.05"},
+    "AUDUSD": {"winner": "bollinger", "ret_pct": 6.10, "walk_forward": "WEAK - OOS +5.85% but only 2 trades, robustness 0.32"},
+    "DXY":    {"winner": "supertrend", "ret_pct": -0.67, "walk_forward": "WEAK - OOS -1.67%; best strategy still negative in-sample"},
+    "GOLD_GC=F": {"winner": "ema_cross(1 trade, meaningless)", "runner_up": "donchian +40.79%", "walk_forward_donchian": "OVERFITTED - zero OOS trades; buy&hold +78% dwarfs everything"},
+    "SPX_^GSPC": {"winner": "donchian", "ret_pct": 17.17, "walk_forward": "MODERATE - OOS -3.72%", "rsi_walk_forward": "MODERATE - OOS +9.03% on 2 trades, robustness 0.67; still under buy&hold 38.1%"}
+  },
+  "hourly_6mo": "ALL 9 strategies NEGATIVE on ALL 7 symbols. Range -5.3% to -39.1%. Cost-dominated (0.15%/trade round cost on hourly FX churn). Identical conclusion to the July EURUSD hourly test.",
+  "conclusion": "No strategy/symbol combination passes walk-forward robustly. Closest: SPX daily rsi (MODERATE, 2 OOS trades - sample too small). FX daily winners are all overfit; FX hourly is uniformly loss-making after costs."
+}

@@ -1,0 +1,31 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Secrets — never commit
+.env
+meridian_key
+meridian_key.pub
+*.key
+*.pem
+credentials*
+secrets*
+config.local.*
+
+# Runtime data (re-downloadable candle cache + live state)
+data/
+
+# Logs
+*.log
+*.jsonl
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Scratch / temp
+*.tmp
+_synctest_*.txt
+_writetest_*.txt

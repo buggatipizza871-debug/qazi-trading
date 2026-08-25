@@ -1,0 +1,24 @@
+{
+  "name": "paper-trading-bot",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Paper-only trading bot. v1: no memory, no persistence, no live broker.",
+  "type": "commonjs",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "scan": "npm run build --silent && node dist/index.js scan",
+    "replay:raw": "npm run build --silent && node dist/index.js replay:raw",
+    "replay:memory": "npm run build --silent && node dist/index.js replay:memory",
+    "memory:reset": "npm run build --silent && node dist/index.js memory:reset",
+    "ui": "npm run build --silent && node dist/server.js",
+    "autoscan": "npm run build --silent && node dist/index.js autoscan",
+    "optimize": "npm run build --silent && node dist/index.js optimize"
+  },
+  "devDependencies": {
+    "typescript": "^5.6.3",
+    "@types/node": "^22.9.0"
+  }
+}
