@@ -29,3 +29,8 @@ Thumbs.db
 *.tmp
 _synctest_*.txt
 _writetest_*.txt
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
